@@ -1,0 +1,10 @@
+.mesh-viewer { position: relative; overflow: hidden; max-width: 100%; }
+.mesh-viewer canvas { display: block; touch-action: none; }
+.mesh-viewer-status {
+  position: absolute; left: 8px; bottom: 8px; padding: 2px 8px; border-radius: 4px;
+  background: rgba(0, 0, 0, .55); color: #fff; font: 12px/1.6 system-ui, sans-serif; pointer-events: none;
+}
+.mesh-viewer-status:empty { display: none; }
+.mesh-viewer-error {
+  padding: 1em; border: 1px solid #c33; border-radius: 4px; color: #c33; background: #fee;
+}

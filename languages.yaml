@@ -1,0 +1,54 @@
+en:
+  PLUGIN_MESHVIEWER:
+    WIDTH: Width
+    WIDTH_HELP: "Display width, e.g. 100%, 800px or 60vw"
+    HEIGHT: Height
+    HEIGHT_HELP: "Display height, e.g. 500px or 60vh"
+    SIZE_INVALID: "Please enter a number with a unit, e.g. 500px or 100%"
+    BACKGROUND: Background color
+    COLOR_INVALID: "Please enter a hex color, e.g. #181a1f"
+    TRANSPARENT: Transparent background
+    TRANSPARENT_HELP: "The page background shows through. Overrides the background color."
+    POINT_SIZE: Point size
+    LAZY: Load when visible
+    LAZY_HELP: "Start loading only when the viewer scrolls into view"
+    SHOW_STATUS: Show progress
+    SHOW_STATUS_HELP: "Small status label in the viewer (point count, errors)"
+    THREE_SOURCE: three.js source
+    THREE_SOURCE_HELP: "Local needs no external server (good for privacy). CDN loads three.js from the address below."
+    THREE_LOCAL: Local (bundled with the plugin)
+    THREE_CDN: CDN
+    THREE_CDN_URL: CDN address
+    THREE_CDN_URL_HELP: "Base address of the three.js package, ending with a slash"
+    CDN_URL_INVALID: "The address must start with https:// and end with a slash"
+    FILE_NOT_FOUND: "3D model not found: %s"
+    FILE_TYPE_INVALID: "Unsupported file type: %s"
+    SRC_MISSING: "No 3D model given (src)"
+    WEBGL_ERROR: "The 3D view needs WebGL, which is not available in this browser."
+de:
+  PLUGIN_MESHVIEWER:
+    WIDTH: Breite
+    WIDTH_HELP: "Darstellungsbreite, z. B. 100%, 800px oder 60vw"
+    HEIGHT: Höhe
+    HEIGHT_HELP: "Darstellungshöhe, z. B. 500px oder 60vh"
+    SIZE_INVALID: "Bitte eine Zahl mit Einheit angeben, z. B. 500px oder 100%"
+    BACKGROUND: Hintergrundfarbe
+    COLOR_INVALID: "Bitte eine Hex-Farbe angeben, z. B. #181a1f"
+    TRANSPARENT: Transparenter Hintergrund
+    TRANSPARENT_HELP: "Der Seitenhintergrund scheint durch. Hat Vorrang vor der Hintergrundfarbe."
+    POINT_SIZE: Punktgröße
+    LAZY: Erst laden, wenn sichtbar
+    LAZY_HELP: "Das Laden startet erst, wenn der Viewer ins Bild scrollt"
+    SHOW_STATUS: Fortschritt anzeigen
+    SHOW_STATUS_HELP: "Kleine Statusanzeige im Viewer (Punktanzahl, Fehler)"
+    THREE_SOURCE: Quelle für three.js
+    THREE_SOURCE_HELP: "Lokal braucht keinen externen Server (gut für den Datenschutz). CDN lädt three.js von der Adresse unten."
+    THREE_LOCAL: Lokal (im Plugin enthalten)
+    THREE_CDN: CDN
+    THREE_CDN_URL: CDN-Adresse
+    THREE_CDN_URL_HELP: "Basisadresse des three.js-Pakets, endet mit einem Schrägstrich"
+    CDN_URL_INVALID: "Die Adresse muss mit https:// beginnen und mit einem Schrägstrich enden"
+    FILE_NOT_FOUND: "3D-Modell nicht gefunden: %s"
+    FILE_TYPE_INVALID: "Nicht unterstützter Dateityp: %s"
+    SRC_MISSING: "Kein 3D-Modell angegeben (src)"
+    WEBGL_ERROR: "Die 3D-Ansicht braucht WebGL, das in diesem Browser nicht verfügbar ist."

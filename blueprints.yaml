@@ -1,0 +1,120 @@
+name: Meshviewer
+author:
+  name: Heiko Stark
+  email: heiko@stark-jena.de
+homepage: https://github.com/heikostark/Grav-meshviewer
+slug: meshviewer
+type: plugin
+version: 1.0.0
+description: "Shows 3D models (PLY, STL, OBJ, GLB, glTF) as a point cloud while they are loading, then as the finished model."
+icon: cube
+keywords: 3d, three.js, ply, stl, obj, glb, gltf, viewer, point cloud
+license: MIT
+dependencies:
+  - { name: grav, version: '>=1.7.0' }
+
+form:
+  validation: loose
+  fields:
+    enabled:
+      type: toggle
+      label: PLUGIN_ADMIN.PLUGIN_STATUS
+      highlight: 1
+      default: 1
+      options:
+        1: PLUGIN_ADMIN.ENABLED
+        0: PLUGIN_ADMIN.DISABLED
+      validate:
+        type: bool
+
+    width:
+      type: text
+      label: PLUGIN_MESHVIEWER.WIDTH
+      help: PLUGIN_MESHVIEWER.WIDTH_HELP
+      default: 100%
+      validate:
+        pattern: '^\d+(\.\d+)?(px|%|vw|em|rem)$'
+        message: PLUGIN_MESHVIEWER.SIZE_INVALID
+
+    height:
+      type: text
+      label: PLUGIN_MESHVIEWER.HEIGHT
+      help: PLUGIN_MESHVIEWER.HEIGHT_HELP
+      default: 500px
+      validate:
+        pattern: '^\d+(\.\d+)?(px|%|vh|em|rem)$'
+        message: PLUGIN_MESHVIEWER.SIZE_INVALID
+
+    background:
+      type: colorpicker
+      label: PLUGIN_MESHVIEWER.BACKGROUND
+      default: '#181a1f'
+      validate:
+        pattern: '^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})$'
+        message: PLUGIN_MESHVIEWER.COLOR_INVALID
+
+    transparent:
+      type: toggle
+      label: PLUGIN_MESHVIEWER.TRANSPARENT
+      help: PLUGIN_MESHVIEWER.TRANSPARENT_HELP
+      highlight: 0
+      default: 0
+      options:
+        1: PLUGIN_ADMIN.YES
+        0: PLUGIN_ADMIN.NO
+      validate:
+        type: bool
+
+    point_size:
+      type: number
+      label: PLUGIN_MESHVIEWER.POINT_SIZE
+      default: 2
+      min: 1
+      max: 20
+      step: 0.5
+      validate:
+        type: float
+        min: 1
+        max: 20
+
+    lazy:
+      type: toggle
+      label: PLUGIN_MESHVIEWER.LAZY
+      help: PLUGIN_MESHVIEWER.LAZY_HELP
+      highlight: 1
+      default: 1
+      options:
+        1: PLUGIN_ADMIN.YES
+        0: PLUGIN_ADMIN.NO
+      validate:
+        type: bool
+
+    show_status:
+      type: toggle
+      label: PLUGIN_MESHVIEWER.SHOW_STATUS
+      help: PLUGIN_MESHVIEWER.SHOW_STATUS_HELP
+      highlight: 1
+      default: 1
+      options:
+        1: PLUGIN_ADMIN.YES
+        0: PLUGIN_ADMIN.NO
+      validate:
+        type: bool
+
+    three_source:
+      type: select
+      label: PLUGIN_MESHVIEWER.THREE_SOURCE
+      help: PLUGIN_MESHVIEWER.THREE_SOURCE_HELP
+      default: local
+      options:
+        local: PLUGIN_MESHVIEWER.THREE_LOCAL
+        cdn: PLUGIN_MESHVIEWER.THREE_CDN
+
+    three_cdn_url:
+      type: text
+      label: PLUGIN_MESHVIEWER.THREE_CDN_URL
+      help: PLUGIN_MESHVIEWER.THREE_CDN_URL_HELP
+      default: 'https://cdn.jsdelivr.net/npm/three@0.170.0/'
+      validate:
+        pattern: '^https://.+/$'
+        message: PLUGIN_MESHVIEWER.CDN_URL_INVALID
